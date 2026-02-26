@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Project Approval System
 
 A full-stack, real-time Project Approval System that streamlines the submission and multi-level approval process of academic or institutional projects. Built with a Node.js/Express backend and a React frontend, it features role-based access control, real-time updates via WebSockets, file uploads to Cloudinary, and automated email notifications.
@@ -148,6 +147,4 @@ The React app will typically run on [http://localhost:3001](http://localhost:300
 ## 🤝 Contributing
 Contributions, issues, and feature requests are welcome! Feel free to check the issues page.
 =======
-# project-approval-system
-project-approval-system
->>>>>>> f3dbf9ce7ac32e611d67ac28cd314786076ed0e9
+

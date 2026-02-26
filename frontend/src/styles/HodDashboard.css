@@ -1,0 +1,167 @@
+/* Glassmorphic Container for the HOD Dashboard */
+.hod-dashboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 30px auto;
+  max-width: 800px;
+  width: 90%;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.15); /* Glass effect background */
+  backdrop-filter: blur(15px);
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.hod-dashboard h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #333;
+  text-align: center;
+}
+
+.hod-dashboard h3 {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  color: #555;
+  text-align: center;
+}
+
+/* Projects Container (Grid Layout) */
+.projects-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+
+.project-card {
+  background: #fff;               /* Pure white background */
+  border-radius: 10px;           /* Slightly rounded corners */
+  padding: 20px;                 /* Spacing inside the card */
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15); /* Soft shadow */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+/* Project Title & Text */
+.project-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.project-abstract {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.student-name {
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.student-name strong {
+  color: #111;
+}
+
+/* Submission Time */
+.submission-time {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+/* File Link Styling */
+.project-file {
+  display: inline-block;
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.project-file:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* Button Container */
+.button-container {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+/* Approve and Reject Buttons */
+.approve-btn,
+.reject-btn {
+  flex: 1;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  color: #fff;
+}
+
+/* Approve Button (Green) */
+.approve-btn {
+  background: linear-gradient(135deg, #38ef7d, #11998e);
+}
+
+.approve-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.approve-btn:active {
+  transform: scale(0.97);
+  opacity: 0.95;
+}
+
+/* Reject Button (Red) */
+.reject-btn {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+.reject-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.reject-btn:active {
+  transform: scale(0.97);
+  opacity: 0.95;
+}
+
+/* Responsive Design Tweaks */
+@media (max-width: 600px) {
+  .project-card {
+    padding: 15px;
+  }
+
+  .project-title {
+    font-size: 1.2rem;
+  }
+
+  .submission-time {
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+  }
+
+  .button-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

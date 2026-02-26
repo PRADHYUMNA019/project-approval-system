@@ -1,0 +1,118 @@
+/* ---------------------------------------
+   GuideDashboard.css
+   --------------------------------------- */
+
+.guide-dashboard {
+    /* Size and positioning */
+    width:100%;
+    margin: 40px auto;
+    padding: 30px;
+    /* Semi-transparent background (white) */
+    background: rgba(255, 255, 255, 0.15);
+  
+    /* The frosted (blur) effect */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  
+    /* Rounded corners and a subtle box-shadow */
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  
+    /* Center text (optional) and set text color */
+    text-align: center;
+    color: #fff; /* Use white or a lighter color for text */
+  }
+  
+  
+  /* Dashboard title */
+  .guide-dashboard h2 {
+    margin-bottom: 20px;
+  }
+  
+  /* Error message styling */
+  .error-message {
+    color: red;
+    margin-bottom: 20px;
+    font-weight: bold;
+  }
+  
+  /* Projects container - responsive grid */
+  .projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px; /* space between cards */
+    margin-top: 20px;
+  }
+  
+  /* 
+     Project card:
+     - White background
+     - Slight shadow
+     - Remove or reduce the glass effect 
+  */
+  .project-card {
+    background: #ffffff; /* Solid white */
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  /* Slight scale-up on hover */
+  .project-card:hover {
+    transform: scale(1.03);
+  }
+  
+  /* Project title */
+  .project-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333; /* Dark text for readability on white */
+  }
+  
+  .project-abstract {
+    color: #000; /* black */
+    margin-bottom: 10px; /* optional spacing */
+  }
+  /* File link styling */
+  .project-file {
+    color: #007bff;
+    text-decoration: underline;
+    cursor: pointer;
+    display: inline-block;
+    margin-bottom: 10px;
+  }
+  
+  /* Button container for spacing */
+  .button-container {
+    margin-top: 10px;
+  }
+  
+  /* Approve & Reject Buttons */
+  .approve-btn,
+  .reject-btn {
+    width: 100px;
+    padding: 8px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .approve-btn {
+    background: rgba(0, 128, 0, 0.8); /* green */
+    color: white;
+  }
+  
+  .reject-btn {
+    background: rgba(255, 0, 0, 0.8); /* red */
+    color: white;
+  }
+  
+  /* Button hover effect */
+  .approve-btn:hover,
+  .reject-btn:hover {
+    opacity: 0.8;
+  }
+  
